@@ -7,4 +7,4 @@
 ```
 但是ios客户端升级后不兼容这种方法，只要我们添加了     -webkit-overflow-scrolling:touch;（平滑滚动样式），隐藏滚动条就会失效。
 
-解决：
+解决：在盒子下加padding-bottom & margin-bottom(对应负值)轻松解决
